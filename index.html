@@ -1,0 +1,12 @@
+---
+layout: default
+title: "Home"
+---
+
+{% for post in site.posts %}
+  <article>
+    {% include meta.html post=post %}
+    {{ post.excerpt }}
+    <footer class="button"><a href="{{ post.url | relative_url }}">Read More</a></footer>
+  </article>
+{% endfor %}

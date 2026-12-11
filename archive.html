@@ -1,0 +1,22 @@
+---
+title: "Archive"
+permalink: "/Archive/"
+layout: default
+---
+
+<main>
+  {% include meta.html post=page %}
+  <nav class="archive">
+  {% for post in site.posts %}
+  <article>
+    <header>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      {%- assign date_format = site.date_format | default: "%d %B, %Y" -%}
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
+    </header>
+    {% if post.description %}<span>{{ post.description | escape }}</span>{% endif %}
+  </article>
+  {% unless forloop.last %}<hr>{% endunless %}
+  {% endfor %}
+  </nav>
+</main>
