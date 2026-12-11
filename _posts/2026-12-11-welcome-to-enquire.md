@@ -3,7 +3,7 @@ title: "Welcome!"
 layout: post
 ---
 
-Welcome to the ENQUIRE project blog! The ENQUIRE project aims to understand how we spend money in cancer care and how much of the deprivation gap in cancer survival can be explained by variation in spending. This information will help inform future policy to reduce the gap.
+Welcome to the ENQUIRE project blog! This project aims to understand how we spend money in cancer care and how much of the deprivation gap in cancer survival can be explained by variation in spending. This information will be used to help inform future policy to reduce the gap. 
 
 ---
 
