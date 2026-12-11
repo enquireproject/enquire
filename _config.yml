@@ -4,7 +4,7 @@ description: "Using routine health data to undErstaNd eQUIty in canceR carE - A 
 permalink: /:title/
 lang: "en"
 excerpt_separator: "---"
-date_format: "%d-%m-%Y"
+date_format: "%d %B %Y"
 baseurl: /
 
 
