@@ -13,7 +13,7 @@ Our project, called ENQUIRE, aims to fill this gap by understanding how we spend
 
 As we start to answer these questions it’s crucial that we understand how people with cancer experience NHS care. In ENQUIRE this means hearing from people who been diagnosed with cancer at a time when they were experiencing financial hardship.
 
-To help us to do this we recently worked with Healthwatch Leeds to arrange a community engagement workshop in October 2026. Twelve people joined the workshop to talk about their experiences. In this blog we will outline what we heard about their experiences of starting the cancer journey. In later blogs we will outline their experiences of getting diagnosed, going through treatment and finally, life after cancer.
+To help us to do this we recently worked with Healthwatch Leeds to arrange a community engagement workshop in October 2026. Twelve people joined the workshop to talk about their experiences. In this series of blogs we will outline what we heard. In this blog we will focus on their experiences starting the cancer journey. In later blogs we will outline their experiences of getting diagnosed, going through treatment and finally, life after cancer.
 
 
 ## Starting the Cancer Journey
