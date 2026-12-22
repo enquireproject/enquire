@@ -34,4 +34,5 @@ Through these four blog posts we’ve heard about how financial hardship can imp
 -	The need for better education was a recurring theme that came up several times. People felt this would improve their ability to advocate for themselves, understand more of the complexities of cancer care and potentially reduce the stigma of cancer in society that means some people struggle to discuss their worries or seek the help they need.
 -	Finally, ensuring that everyone, wherever or whoever they are can access timely diagnosis and recommended treatment was agreed to be crucial to ensuring NHS cancer care is fair for all.
 
+
 ![Life After Treatment](/assets/images/9b.jpg)
