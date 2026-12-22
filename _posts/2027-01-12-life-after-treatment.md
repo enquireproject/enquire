@@ -25,6 +25,7 @@ Finally, whilst support for people with cancer was crucial, cancer also impacts 
 
 --- 
 
+## Making Cancer Care More Accessible to All
 
 Through these four blog posts we’ve heard about how financial hardship can impact on each part of the cancer journey but bringing these together it’s clear that some things crop up again and again:
 
