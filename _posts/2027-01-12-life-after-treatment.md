@@ -15,7 +15,9 @@ The end of treatment doesn’t always mark an end of the impact of cancer on a p
 
 Sometimes unanticipated things happened, particularly with long-term side-effects of treatment. People reported struggling with the change in body image too, due to loss of hair, reduced fitness or weight gain. These impacted life and hobbies and could have knock on effects to a person’s mental health. People felt that there was a lack of rehabilitation available after cancer and adapting to their new capability sometimes meant having to return to a different role at work. For others this return to work was too quick and forced upon them by a lack of money.
 
+
 ![Life After Treatment](/assets/images/8b.jpg)
+
 
 Support to understand next steps and to navigate complex healthcare systems remained important at this stage. For those with multiple long-term conditions it was sometimes difficult to co-ordinate the large number of appointments they now had. People also reported struggling to keep up with prescriptions and worrying about how well older people and those without smart phones would be able to do this given that the process had moved online. Support was also needed to continue to navigate the benefits system. Signposting of available benefits was needed and people felt that the processes were not always accessible and that language barriers need to be addressed to ensure everyone can get access. 
 
@@ -32,3 +34,4 @@ Through these four blog posts we’ve heard about how financial hardship can imp
 -	The need for better education was a recurring theme that came up several times. People felt this would improve their ability to advocate for themselves, understand more of the complexities of cancer care and potentially reduce the stigma of cancer in society that means some people struggle to discuss their worries or seek the help they need.
 -	Finally, ensuring that everyone, wherever or whoever they are can access timely diagnosis and recommended treatment was agreed to be crucial to ensuring NHS cancer care is fair for all.
 
+![Life After Treatment](/assets/images/9b.jpg)
