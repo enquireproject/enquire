@@ -25,6 +25,7 @@ Finally, whilst support for people with cancer was crucial, cancer also impacts 
 
 --- 
 
+
 Through these four blog posts we’ve heard about how financial hardship can impact on each part of the cancer journey but bringing these together it’s clear that some things crop up again and again:
 
 -	The need for information, delivered in a timely way that is usable by each individual was a constant concern from the point at which the suspicion of cancer was raised right through to follow-up at the end of treatment. 
