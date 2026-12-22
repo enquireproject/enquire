@@ -6,7 +6,7 @@ layout: post
 
 ![Cancer and Financial Hardship](/assets/images/Nifty-Cover.jpg)
 
----
+
 
 ## Finding Out What Was Wrong
 
