@@ -16,7 +16,7 @@ When a patient reports a possible cancer symptom to their doctor, the doctor can
 
 The people we spoke with found this time, between raising a concern and getting a diagnosis, really difficult. Fear and uncertainty meant concentrating on anything else was really difficult. This made continuing to work really hard and it was made harder by having to attend the hospital for multiple visits to get tests done. Not everyone’s employer was understanding about this and it wasn’t clear how to access benefits at this early stage. 
 
-![Finding Out What Was Wrong](/assets/images/Nifty-Finding-Out-Wrong.jpg)
+![Finding Out What Was Wrong](/assets/images/2b.jpg)
 
 This uncertain time was made more difficult when the standard pathway wasn’t followed, maybe because their initial concerns had been recognised in the Accident and Emergency Department rather than by a GP. Something we know happens more often for people living with financial hardship.
 
