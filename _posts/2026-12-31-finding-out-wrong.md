@@ -1,6 +1,11 @@
 ---
 title: "Understanding Cancer Experiences: Part 2"
 layout: post
+
+---
+
+![Cancer and Financial Hardship](/assets/images/Nifty-Cover.jpg)
+
 ---
 
 ## Finding Out What Was Wrong
