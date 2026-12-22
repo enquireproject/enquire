@@ -8,6 +8,7 @@ layout: post
 
 
 
+
 ## Finding Out What Was Wrong
 
 When a patient reports a possible cancer symptom to their doctor, the doctor can make a referral to the hospital for tests to be carried out to find out if there is a cancer. Multiple appointments and tests are needed to work out if someone has cancer and how it could be treated before they meet a doctor who can tell them about this treatment. 
